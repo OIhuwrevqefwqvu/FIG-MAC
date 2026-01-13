@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+
+# Large data/artifacts (do not upload)
+data/
+dataset/
+workspace/
+runs/
+workflow_outputs/
+Scientific_Hypothesis_Reports/
+debug_context/
+temp_reports/
+.autodl/
+.Trash-0/
+
+# Large project subdirs
+Myexamples/data/
+Myexamples/vdb/
+Myexamples/workflow_outputs/
+Myexamples/evaluation_system/batch_results/
+Myexamples/build_graph_connections/*.csv
+
+# Node
+**/node_modules/
